@@ -68,9 +68,9 @@ Task 5
 
 ![](https://github.com/Tejaswi789/python_LAB3/blob/master/Documentation/5b.JPG)
 
+Task 6:
 
-
-
+The accuracy has been increased using LSTM by tuning the hyperparameters
 
 
 
