@@ -46,6 +46,32 @@ Applying Logistic Regression
 
 ![](https://github.com/Tejaswi789/python_LAB3/blob/master/Documentation/2d.JPG)
 
+# Task 3:
+
+![](https://github.com/Tejaswi789/python_LAB3/blob/master/Documentation/3a.JPG)
+
+![](https://github.com/Tejaswi789/python_LAB3/blob/master/Documentation/3b.JPG)
+
+
+# Task 4:
+
+![](https://github.com/Tejaswi789/python_LAB3/blob/master/Documentation/4a.JPG)
+
+![](https://github.com/Tejaswi789/python_LAB3/blob/master/Documentation/4b.JPG)
+
+
+Task 5
+
+![](https://github.com/Tejaswi789/python_LAB3/blob/master/Documentation/5c.JPG)
+
+![](https://github.com/Tejaswi789/python_LAB3/blob/master/Documentation/5a.JPG)
+
+![](https://github.com/Tejaswi789/python_LAB3/blob/master/Documentation/5b.JPG)
+
+
+
+
+
 
 
 
