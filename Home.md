@@ -1,18 +1,20 @@
-LAB-3 Wiki
+# LAB-3 Wiki
 
-Contributers:
+## Contributers:
 
-Tejaswi Ayyadapu-02
-Himabindu Vatsavayi-
-Apooorva Geetanjali Avadhanula-01
+## Tejaswi Ayyadapu-02
 
-Task1:
+## Himabindu Vatsavayi-
 
-Build a Sequential model using keras to implement Linear Regression with house dataset
-For 
-batch_size = 128
-nb_classes = 10
-nb_epoch = 30
+## Apooorva Geetanjali Avadhanula-01
+
+# Task1:
+
+### Build a Sequential model using keras to implement Linear Regression with house dataset
+### For 
+### batch_size = 128
+### nb_classes = 10
+### nb_epoch = 30
 
 
 
@@ -32,7 +34,7 @@ After changing batch size , activation function
 ![](https://github.com/Tejaswi789/python_LAB3/blob/master/Documentation/1f.JPG)
 
 
-Task-2
+# Task-2
 
 Applying Logistic Regression
 
