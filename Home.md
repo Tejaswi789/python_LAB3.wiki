@@ -46,6 +46,13 @@ Applying Logistic Regression
 
 ![](https://github.com/Tejaswi789/python_LAB3/blob/master/Documentation/2d.JPG)
 
+## After tuning the hyperparameters
+
+
+![](https://github.com/Tejaswi789/python_LAB3/blob/master/Documentation/2new.JPG)
+
+![](https://github.com/Tejaswi789/python_LAB3/blob/master/Documentation/2new1.JPG)
+
 # Task 3:
 
 ![](https://github.com/Tejaswi789/python_LAB3/blob/master/Documentation/3a.JPG)
