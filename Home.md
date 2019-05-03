@@ -66,6 +66,13 @@ Applying Logistic Regression
 
 ![](https://github.com/Tejaswi789/python_LAB3/blob/master/Documentation/4b.JPG)
 
+## Loss and accuracy graphs
+
+![](https://github.com/Tejaswi789/python_LAB3/blob/master/Documentation/3new.JPG)
+
+
+![](https://github.com/Tejaswi789/python_LAB3/blob/master/Documentation/3new1.JPG)
+
 
 Task 5
 
